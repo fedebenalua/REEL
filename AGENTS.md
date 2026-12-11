@@ -29,6 +29,8 @@ El nivel es el de los ejemplos: `ejemplo/estrella-verde/estrella-verde.mp4` y `e
   en otras. Lo programado se apunta en `publicados.json`; `estado` lo enseña. No publiques dos veces el mismo vídeo.
 - La clave de Zernio va en `.env.local` como `ZERNIO_API_KEY`. Si falta, `node motor/clave.mjs --zernio` abre una
   página para pegarla. Nunca se pide en el chat.
+- La clave de Whop va en `.env.local` como `WHOP_API_KEY`. Si falta, `node motor/clave.mjs --whop` abre una página
+  para pegarla. Nunca se pide en el chat.
 - Si el creador pide programar la publicación, pregunta solo la fecha y la hora, y usa la programación de Zernio.
 - Tras publicar, dile en una línea dónde ha salido (red y enlace). Si falla, dile qué ha pasado y no reintentes en
   bucle ni publiques dos veces.
